@@ -127,9 +127,3 @@ Apex Steel Group
 Tel: +254 721 175 059
 
 ---
-
-## How to Use This CV
-
-1. This CV merges your IT Support experience with new Data Analytics skills — perfect for Assignment 6B.
-2. Save as PDF and upload to your `plp-da-career-pack` GitHub repository.
-3. Submit the repo URL on the PLP LMS for Assignment 6B.
